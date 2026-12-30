@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Sitemap: https://saurabhsippy91.github.io/sitemap.xml
+Sitemap: https://saurabhsippy91.github.io/smartworld-one-dxp/sitemap.xml
+Sitemap: https://saurabhsippy91.github.io/skymarx-horizon-one/sitemap.xml
+Sitemap: https://saurabhsippy91.github.io/kannan-greens-ghaziabad/sitemap.xml

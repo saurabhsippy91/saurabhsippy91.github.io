@@ -1,0 +1,67 @@
+*{box-sizing:border-box}
+:root{--ink:#081d39;--gold:#eec478;scroll-padding-top:95px}
+body{margin:0;color:var(--ink);font:15px/1.65 Inter,Arial,sans-serif}
+a{color:inherit;text-underline-offset:4px}
+.wrap,nav{width:min(90%,1160px);margin:auto}
+header{position:sticky;top:0;z-index:3;background:white;box-shadow:0 2px 14px #00142e13}
+nav,.brand,nav div,.line{display:flex;align-items:center;justify-content:space-between;gap:26px}
+nav{height:80px;font-weight:600;font-size:14px}
+nav a,.btn,.go{text-decoration:none}
+.brand{font:600 26px 'Playfair Display',Georgia;gap:9px}
+.brand span{display:block;position:relative;width:52px;height:49px;overflow:hidden}
+.brand img{position:absolute;width:106px;top:-15px;left:-27px}
+.btn,button{display:inline-block;border:none;background:var(--gold);color:var(--ink);font:600 14px Inter,Arial;padding:16px 22px;border-radius:7px;cursor:pointer}
+nav .btn{background:var(--ink);color:white}
+.hero{color:white;padding:74px 0 60px;background:linear-gradient(90deg,#04152dfc,#081b35ba 43%,#0719341c),url(skymarx.jpg) center 55%/cover}
+small{font-size:11px;letter-spacing:.17em;text-transform:uppercase;color:#885d18;font-weight:700}
+.hero small,em,#about small,output{color:var(--gold)}
+h1,h2,h3{font:500 44px/1.13 'Playfair Display',Georgia,serif;margin:12px 0 20px}
+h1{font-size:clamp(48px,6vw,84px);letter-spacing:-.03em}
+.hero p{font-size:17px;max-width:500px}
+form,.cards,.loan{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+#finder{grid-template-columns:1.35fr 1fr 1fr auto;align-items:center;background:white;color:var(--ink);margin-top:38px;padding:20px;border-radius:12px;box-shadow:0 16px 44px #0002}
+label{font-size:12px;font-weight:700;display:block;min-width:0}
+input,select{display:block;width:100%;font:400 16px Inter,Arial;background:white;border:none;border-bottom:1px solid #c9cfd7;color:var(--ink);padding:9px 0}
+.pad{padding-block:60px}
+#reset{background:none;padding:8px;text-decoration:underline}
+#results{margin:0 0 22px;color:#506075}
+article{overflow:hidden;border:1px solid #dbe0e6;border-radius:14px;box-shadow:0 8px 24px #00122e09}
+article img{width:100%;height:212px;object-fit:cover;display:block;object-position:center 68%}
+article div{padding:22px}
+article p{margin:4px 0;color:#495969}
+article b{display:block;font-size:20px;margin-top:18px}
+h3{font-size:26px;margin:8px 0}
+.go{display:block;border-top:1px solid #ddd;margin-top:18px;padding-top:14px;font-weight:600}
+.go:hover,nav div a:hover{color:#926210}
+.note,footer{font-size:13px;color:#526073;margin-top:22px}
+.soft{background:#f6f5f1}
+.scroll{overflow:auto}
+table{width:100%;min-width:660px;border-collapse:collapse;text-align:left}
+td,th{padding:15px;border-bottom:1px solid #ccd1d7}
+thead{background:var(--ink);color:white}
+.loan{grid-template-columns:1.6fr 1fr;align-items:center}
+.total,#about{background:var(--ink);color:white}
+.total{padding:26px;border-radius:12px}
+output{display:block;font-size:34px;font-weight:600}
+#about p{max-width:680px}
+#about .btn{margin:14px 15px 0 0}
+footer{padding:28px 0}
+@media(max-width:900px){
+nav div{display:none}
+#finder{grid-template-columns:1fr 1fr}
+.cards,.loan{grid-template-columns:1fr}
+article img{height:clamp(190px,52vw,330px)}
+}
+@media(max-width:600px){
+nav{gap:6px;height:68px}
+.brand{font-size:21px;gap:4px}
+nav .btn{padding:12px 9px;font-size:12px}
+.hero{padding:40px 0;background-position:64% center}
+.hero p{font-size:15px}
+#finder,#calc{grid-template-columns:1fr;gap:14px}
+#finder{margin-top:20px}
+h2{font-size:32px}
+.pad{padding-block:38px}
+#reset{flex:none;font-size:12px}
+.line{gap:6px}
+}
